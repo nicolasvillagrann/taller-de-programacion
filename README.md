@@ -1,6 +1,7 @@
-# Taller de programaci贸
-Repositorio personal
-_"Nicolas Villagran, Facultad de informatica. UNLP"_
+# Taller de programaci贸n
+Repositorio personal: _"Nicolas Villagran, Facultad de informatica. UNLP"_
 
-## Descripcion
-Repositorio de ejercicio practicos de las clases y m贸dulos de la materia. Fue creado con el fin practico de reunir el codigo de dichos ejercicios en un repositorio remoto el cual pueda trabajar tanto en mi computo personal como en cualquier pc que sea de propiedad de la facultad.
+## Descripci贸n
+Repositorio de ejercicios practicos de las clases y m贸dulos de la materia. Fue creado con el fin practico de reunir elcodigo de dichos ejercicios en un repositorio remoto el cual pueda trabajar tanto en mi computo personal como en cualquier pc que sea de propiedad de la facultad.
+
+Se presenta tambi胣 para cualquier alumno, actual o futuro, que le sirva como *ayuda* o guia (no oficial de la universidad).
